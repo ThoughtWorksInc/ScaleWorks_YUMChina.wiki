@@ -34,4 +34,5 @@ To start and stop zabbix-agent service anytime use following commands.
     $ service zabbix-agent start
     $ service zabbix-agent stop
 
+Please refer to [discovery/auto-registration]() to enable the monitoring with the agent.
 
